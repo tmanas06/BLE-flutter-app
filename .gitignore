@@ -1,0 +1,99 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_scratchpad.txt
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configurations and tasks you have defined
+# for your project. You might want to check this into your repo to share with
+# other developers, but if you don't want to, uncomment the next line.
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android related
+**/android/**/generated/
+**/android/gen/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/key.properties
+**/android/app/src/main/res/values/strings.xml (if you don't want to share your app name)
+
+# iOS related
+**/ios/Flutter/App.framework
+**/ios/Flutter/App.podspec
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.framework.zip
+**/ios/Flutter/App.podspec.json
+**/ios/Flutter/Flutter.framework.zip
+**/ios/Flutter/Flutter.podspec.json
+**/ios/Pods/
+**/ios/.http/
+**/ios/Config/config.json
+**/ios/Flutter/Config.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.h
+**/ios/Runner/GeneratedPluginRegistrant.m
+**/ios/DerivedData/
+*.moved-aside
+
+# macOS related
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedConfig.xcconfig
+**/macos/Flutter/flutter_export_environment.sh
+**/macos/ServiceDefinitions.json
+**/macos/Runner/GeneratedPluginRegistrant.swift
+
+# Linux related
+**/linux/flutter/ephemeral/
+**/linux/flutter/generated_config.xcconfig
+
+# Windows related
+**/windows/flutter/ephemeral/
+**/windows/flutter/generated_config.cpp
+**/windows/flutter/generated_config.h
+**/windows/flutter/generated_plugin_registrant.cpp
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+
+# Web related
+lib/generated_plugin_registrant.dart
+
+# Exceptions to above rules
+!**/ios/Runner/GeneratedPluginRegistrant.h
+!**/ios/Runner/GeneratedPluginRegistrant.m
+!**/macos/Runner/GeneratedPluginRegistrant.swift
+!**/windows/flutter/generated_plugin_registrant.cpp
+!**/windows/flutter/generated_plugin_registrant.h
